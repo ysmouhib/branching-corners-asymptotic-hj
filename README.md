@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/ysmouhib/branching-corners-asymptotic-hj/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ysmouhib/branching-corners-asymptotic-hj/actions/workflows/ci.yml)
 [![Lean 4.35.0](https://img.shields.io/badge/Lean-4.35.0%20(Init--only)-blue.svg)](./lean)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25621190-007ec6.svg)](https://doi.org/10.5281/zenodo.25621190)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
 Self-contained zero-float certificate archive (`int` / `fractions.Fraction`) and `Init`-only **Lean 4.35.0** formalization (`0` Mathlib dependencies, `0 sorry`, `0 native_decide`, `0` custom axioms) advancing asymptotic bounds for **2D and $`m`$-simplex corner-free sets** ($`r_\angle(N)`$, $`r_\angle(\mathbb{Z}_q^n)`$, $`r_{\angle_m}(G)`$), **multiparty Number-on-Forehead (NOF) communication complexity** ($`D_{m+1}(\mathrm{Eval}_G)`$), and **Hales–Jewett / van der Waerden torus blow-ups** ($`\mathrm{HJ}`$, $`\mathrm{HJ}_{\mathrm{sym}}`$, $`\kappa_{\mathrm{sym}}`$).
