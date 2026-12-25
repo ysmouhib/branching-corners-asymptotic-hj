@@ -1,12 +1,12 @@
 {
   "schema": "branching-corners-asymptotic-hj-manifest-v1",
   "file_count": 20,
-  "total_bytes": 467321,
+  "total_bytes": 467509,
   "files": [
     {
       "path": ".zenodo.json",
       "bytes": 2706,
-      "sha256": "a3f2b7aeccafb957ba2f272e81332fea946eaafd1f73fd283cdee5b34e19696b"
+      "sha256": "5986437ffe3c823c37df9b48477cc16811091d8e647607f48d31ec8a3c0f8a43"
     },
     {
       "path": "certificates/CERT_CONTINUOUS_AND_DISCRETE_BRW_CORNERS.json",
@@ -31,7 +31,7 @@
     {
       "path": "CITATION.cff",
       "bytes": 1868,
-      "sha256": "d0e5a736fe7241d932a40830b17727e4df5f140fd09bfcd6308a288ed6a7b619"
+      "sha256": "209e823da682340a931e7bf159765595136b9cfe47c73aee77bf20afb73478d6"
     },
     {
       "path": "docs/BLUEPRINT.md",
@@ -90,8 +90,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10096,
-      "sha256": "bd672e16d8c88a4cfac8210e128db651808251d3d11a4412044905c20a2deb38"
+      "bytes": 10284,
+      "sha256": "598f1fccaf8aa622ef0c04c911b0965bbc85eaec105037f10e13385589c9fd94"
     },
     {
       "path": "tests/test_verifier.py",

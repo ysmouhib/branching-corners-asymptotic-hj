@@ -1,5 +1,5 @@
 {
-  "title": "branching-corners-asymptotic-hj: Multi-Branch Corner-Potential Lifts, NOF Protocols, Odd-vs-Even Modular Dichotomy, and Zero-Loss Hales-Jewett Torus Blow-Ups in Lean 4 (v1.0.0)",
+  "title": "branching-corners-asymptotic-hj: Multi-Branch Corner-Potential Lifts, NOF Protocols, Odd-vs-Even Modular Dichotomy, and Zero-Loss Hales-Jewett Torus Blow-Ups in Lean 4 (v1.0.1)",
   "upload_type": "software",
   "description": "<p>Self-contained zero-float verification archive and <code>Init</code>-only Lean 4.35.0 formalization (<code>BranchingCornersHJ</code>: zero Mathlib, zero <code>sorry</code>, zero <code>native_decide</code>, zero custom axioms) advancing asymptotic bounds for 2D and <em>m</em>-simplex corner-free sets, (<em>m</em>+1)-player Number-on-Forehead (NOF) communication complexity, and Hales&ndash;Jewett torus blow-ups.</p><ul><li><strong>Continuous Branching-Shift Corners:</strong> Breaks Hunter's 1-copy <code>3/4</code> potential ceiling via pairwise-independent branching random walks (<code>&lambda;_BRW^(2) = exp(W_0(-1/(2e))) &gt; 0.792976</code>), improving integer 2D corners <code>r_&ang;(N)</code> (<code>-10.21%</code> exponent) and symmetric 3-letter Hales&ndash;Jewett <code>log_2 &kappa;_sym(3, r) &ge; (0.373526 - o(1))(log_2 r)^2</code> (<code>+24.02%</code>).</li><li><strong>Multi-Branch Finite-Group Corners &amp; NOF Protocols:</strong> Proves <code>r_&ang;(F_2^n) &ge; 3.45324^{n-o(n)} &gt; 39^{n/3}</code> (<code>D_3(Eval_{F_2^n}) &le; 0.21206 n + o(n)</code>, plus an unconditional finite-depth <code>2K=120</code> exact dyadic CDF proof), <code>r_&ang;(F_3^n) &ge; 7.39848^{n-o(n)} &gt; 7^n</code> (<code>D_3 &le; 0.28270 n + o(n)</code>), and universal <em>m</em>-simplex 2-branch kernels with density <code>&gt; 1 - 2^{-(m-1)} &rarr; 1</code>.</li><li><strong>1-Copy Odd-vs-Even Modular Dichotomy &amp; Zero-Loss Torus Lifts:</strong> Formalizes the all-dimension <code>1 - 2^{-D}</code> even-modulus ceiling versus <code>(3M^2+1)/4</code>, <code>24/27</code> on <code>F_3^3</code>, <code>78/81</code> on <code>F_3^4</code>, and <code>3^D - D - 1</code> profiles; zero-loss staircase cyclic-to-torus lifts closing the <code>r = 2, 3</code> super-exponential <code>&kappa;_sym(t, r)</code> gap; and carry-immune torus palette bases for <code>r = 2..20</code>.</li></ul>",
   "creators": [
@@ -26,6 +26,6 @@
       "scheme": "doi"
     }
   ],
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publication_date": "2026-12-25"
 }
