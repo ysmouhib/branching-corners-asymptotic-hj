@@ -1,7 +1,7 @@
 {
   "schema": "branching-corners-asymptotic-hj-manifest-v1",
   "file_count": 20,
-  "total_bytes": 467661,
+  "total_bytes": 467687,
   "files": [
     {
       "path": ".zenodo.json",
@@ -35,13 +35,13 @@
     },
     {
       "path": "docs/BLUEPRINT.md",
-      "bytes": 4164,
-      "sha256": "bec673c793d44dc171baa003cf12d1f066ca6ade58ba909cbdf426105f2a61cb"
+      "bytes": 4168,
+      "sha256": "849630e3e70791154d46e912fa798e90662f0da417ffc986183522c66186b687"
     },
     {
       "path": "docs/MILESTONES.md",
-      "bytes": 1366,
-      "sha256": "d070b293bfb1c4be120342e65ab19bdd0dabe78720ee5a63f3a0f15690a2f298"
+      "bytes": 1388,
+      "sha256": "d09811056c89af1eca966ac3582e3ae9d26ada78536ad59a1f204127b0c50124"
     },
     {
       "path": "illustrations/00_overview.svg",
