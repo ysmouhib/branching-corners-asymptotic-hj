@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 400" width="1120" height="400" role="img" aria-label="Branching Corners and Asymptotic Hales-Jewett Overview">
+  <rect x="0" y="0" width="1120" height="400" fill="#0f172a" rx="14"/>
+  <text x="560" y="42" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" text-anchor="middle">Branching Corner-Potential Lifts, NOF Protocols &amp; Asymptotic Hales-Jewett Bounds</text>
+  <text x="560" y="68" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="14" text-anchor="middle">100% Zero-Float Exact Rational Certificates + Init-Only Pure-Kernel Lean 4.35.0 Formalization (0 sorry, 0 native_decide)</text>
+
+  <rect x="30" y="96" width="250" height="270" fill="#1e293b" stroke="#38bdf8" stroke-width="2" rx="10"/>
+  <text x="155" y="126" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="middle">1. Continuous BRW Corners</text>
+  <text x="155" y="154" fill="#e2e8f0" font-family="monospace" font-size="13" text-anchor="middle">lambda_BRW = e^{W_0(-1/2e)}</text>
+  <text x="155" y="176" fill="#f8fafc" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle">&gt; 0.792976 &gt; 3/4</text>
+  <text x="155" y="208" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle">Breaks Hunter 1-copy 3/4 ceiling</text>
+  <text x="155" y="232" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">r_angle(N): exp 1.63621 (-10.2%)</text>
+  <text x="155" y="256" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">kappa_sym(3,r): 0.373526 (+24%)</text>
+  <text x="155" y="286" fill="#94a3b8" font-family="monospace" font-size="11" text-anchor="middle">2-copy: 9/16 &lt; 109/192 &lt; 41/72</text>
+  <text x="155" y="340" fill="#38bdf8" font-family="monospace" font-size="11" text-anchor="middle">branching_shift_corner_lift</text>
+
+  <rect x="300" y="96" width="250" height="270" fill="#1e293b" stroke="#34d399" stroke-width="2" rx="10"/>
+  <text x="425" y="126" fill="#34d399" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="middle">2. Multi-Branch Finite Groups</text>
+  <text x="425" y="154" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="700" text-anchor="middle">F_2^n: 3.45324^n &gt; 39^{n/3}</text>
+  <text x="425" y="176" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="700" text-anchor="middle">F_3^n: 7.39849^n &gt; 7^n</text>
+  <text x="425" y="208" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle">Shatters ITCS 2022 (2111.08262)</text>
+  <text x="425" y="232" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">D_3(Eval_F2) &lt;= 0.21205 n</text>
+  <text x="425" y="256" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">D_3(Eval_F3) &lt;= 0.28270 n</text>
+  <text x="425" y="286" fill="#94a3b8" font-family="monospace" font-size="11" text-anchor="middle">m-Simplex T_pair &gt; 1 - 2^{-(m-1)}</text>
+  <text x="425" y="340" fill="#34d399" font-family="monospace" font-size="11" text-anchor="middle">z2_4_3branch_kernel_valid</text>
+
+  <rect x="570" y="96" width="250" height="270" fill="#1e293b" stroke="#f59e0b" stroke-width="2" rx="10"/>
+  <text x="695" y="126" fill="#f59e0b" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="middle">3. 1-Copy Odd vs Even Moduli</text>
+  <text x="695" y="154" fill="#e2e8f0" font-family="monospace" font-size="13" text-anchor="middle">Even Z_{2h}^D &lt;= 1 - 2^{-D}</text>
+  <text x="695" y="176" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="700" text-anchor="middle">Odd F_3^D: 24/27, 78/81</text>
+  <text x="695" y="208" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle">2-torsion coset telescoping vs</text>
+  <text x="695" y="232" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">2D odd band: (3M^2 + 1) / 4</text>
+  <text x="695" y="256" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">All-D profile: 3^D - D - 1</text>
+  <text x="695" y="286" fill="#94a3b8" font-family="monospace" font-size="11" text-anchor="middle">Verified across D = 3..10</text>
+  <text x="695" y="340" fill="#f59e0b" font-family="monospace" font-size="11" text-anchor="middle">even_modulus_all_dim_coset</text>
+
+  <rect x="840" y="96" width="250" height="270" fill="#1e293b" stroke="#c084fc" stroke-width="2" rx="10"/>
+  <text x="965" y="126" fill="#c084fc" font-family="system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="middle">4. Zero-Loss Torus Blow-Ups</text>
+  <text x="965" y="154" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="700" text-anchor="middle">Closes r = 2, 3 kappa_sym</text>
+  <text x="965" y="176" fill="#e2e8f0" font-family="monospace" font-size="13" text-anchor="middle">Palette Bases r = 2..20</text>
+  <text x="965" y="208" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle">Staircase w_i = i + 1 cyclic lift</text>
+  <text x="965" y="232" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">beta_16 = 234.4, beta_20 = 447.6</text>
+  <text x="965" y="256" fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">Half-height symmetric Shelah</text>
+  <text x="965" y="286" fill="#94a3b8" font-family="monospace" font-size="11" text-anchor="middle">HJ(3,r) &lt; (1 + r^{-2}) F(r)</text>
+  <text x="965" y="340" fill="#c084fc" font-family="monospace" font-size="11" text-anchor="middle">torus_palette_blowup_lift</text>
+</svg>

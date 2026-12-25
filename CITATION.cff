@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+title: "branching-corners-asymptotic-hj: Multi-Branch Corner-Potential Lifts, NOF Protocols, Odd-vs-Even Modular Dichotomy, and Zero-Loss Hales-Jewett Torus Blow-Ups in Lean 4"
+message: "If you use the Lean 4 formalization, zero-float rational certificates, or corner/NOF/Hales-Jewett bounds from this repository, please cite this software."
+type: software
+authors:
+  - family-names: Mouhib
+    given-names: Younes
+    affiliation: "Independent Researcher"
+    email: "ysmouhib@gmail.com"
+repository-code: "https://github.com/ysmouhib/branching-corners-asymptotic-hj"
+url: "https://github.com/ysmouhib/branching-corners-asymptotic-hj"
+version: "1.0.0"
+date-released: "2026-12-25"
+license: MIT
+keywords:
+  - additive combinatorics
+  - corner-free sets
+  - branching random walks
+  - Number-on-Forehead communication complexity
+  - Hales-Jewett theorem
+  - van der Waerden numbers
+  - formal verification
+  - Lean 4
+abstract: >-
+  Self-contained zero-float certificate archive (Python 3.10+ int/Fraction stdlib verifier)
+  and Init-only Lean 4.35.0 formalization (BranchingCornersHJ: zero Mathlib, zero sorry,
+  zero native_decide, zero custom axioms) establishing multi-copy continuous branching-shift
+  corner potentials breaking Hunter's 3/4 barrier (lambda_BRW^(2) = exp(W_0(-1/(2e))) > 0.792976,
+  sharpening r_angle(N) and kappa_sym(3, r)), multi-branch discrete finite-group corner kernels
+  shattering ITCS 2022 bounds (F_2^n >= 3.45324^n > 39^{n/3}, F_3^n >= 7.39848^n > 7^n,
+  m-simplex density > 1 - 2^{-(m-1)} -> 1, and improved (m+1)-player NOF Eval protocols),
+  the all-dimension 1-copy odd-vs-even modular corner dichotomy (1 - 2^{-D} vs 24/27, 78/81,
+  3^D - D - 1), zero-loss staircase cyclic-to-torus lifts closing the r = 2, 3 super-exponential
+  kappa_sym(t, r) gap, and carry-immune torus palette blow-up bases across r = 2..20.

@@ -1,0 +1,70 @@
+name: Verify Zero-Float Rational Certificates and Init-Only Lean 4.35.0 Proofs
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  hygiene-and-zero-float-verify:
+    name: Stage 1 - Hygiene, AST Zero-Float Audit, Tamper Tests & Exact Replay
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Static Lean lint & path-leak scan
+        run: |
+          python - << 'EOF'
+          import pathlib, re
+          leak_pat = re.compile(r"[A-Za-z]:[\\/]Users[\\/][A-Za-z0-9._-]+|/(?:Users|home|root|mnt)/[A-Za-z0-9._-]+/|file:[/]{3}", re.I)
+          for p in pathlib.Path(".").rglob("*"):
+              if not p.is_file() or ".git" in p.parts or ".lake" in p.parts:
+                  continue
+              if p.suffix in {".py", ".md", ".lean", ".yml", ".yaml", ".toml", ".cff", ".json", ".txt", ".svg"}:
+                  assert not leak_pat.search(p.read_text(encoding="utf-8", errors="replace")), f"Leak in {p}"
+          print("Path-leak scan PASS.")
+          EOF
+          python -B lean/audit_lean_axioms.py --static-only
+      - name: Run 10/10 unit & 1-byte tamper-rejection tests (pure stdlib)
+        run: python -B -m unittest discover -s tests -v
+      - name: Run standalone zero-float verifier (pure stdlib, NO pip install)
+        run: python -B verify_all.py
+
+  windows-lf-manifest-check:
+    name: Stage 2 - Windows Cross-Platform LF SHA-256 & Tamper Suite
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify SHA-256 manifest LF integrity and unit tests on Windows
+        run: python -B -m unittest discover -s tests -v
+
+  lean4-pure-kernel-audit:
+    name: Stage 3 - Lean 4.35.0 Init-Only Build & Dynamic Lean.collectAxioms Audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install elan (Lean 4.35.0)
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain leanprover/lean4:v4.35.0
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+      - name: Build BranchingCornersHJ & run dynamic Lean.collectAxioms audit
+        run: |
+          cd lean && lake build BranchingCornersHJ
+          python -B audit_lean_axioms.py

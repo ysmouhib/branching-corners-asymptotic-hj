@@ -1,0 +1,6 @@
+name = "BranchingCornersHJ"
+version = "1.0.0"
+defaultTargets = ["BranchingCornersHJ"]
+
+[[lean_lib]]
+name = "BranchingCornersHJ"

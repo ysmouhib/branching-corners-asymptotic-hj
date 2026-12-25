@@ -1,0 +1,107 @@
+{
+  "schema": "branching-corners-asymptotic-hj-manifest-v1",
+  "file_count": 20,
+  "total_bytes": 467321,
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 2706,
+      "sha256": "a3f2b7aeccafb957ba2f272e81332fea946eaafd1f73fd283cdee5b34e19696b"
+    },
+    {
+      "path": "certificates/CERT_CONTINUOUS_AND_DISCRETE_BRW_CORNERS.json",
+      "bytes": 19568,
+      "sha256": "cd35d01efe4bf9fe9eba88865096e5b266bb288986e565bd1ade6736dfa49011"
+    },
+    {
+      "path": "certificates/CERT_CYCLIC_TORUS_BRIDGES_AND_HJ3R.json",
+      "bytes": 47474,
+      "sha256": "90402c58fc678cfe658dc3e26bc4e4509eaaec9712003699170ac4e68719ca81"
+    },
+    {
+      "path": "certificates/CERT_ODD_MODULUS_CORNER_POTENTIALS.json",
+      "bytes": 84267,
+      "sha256": "066f8928834ad93ec0c886c13f91ea0da67e44b77c9041c5f57d9f8f9501f046"
+    },
+    {
+      "path": "certificates/CERT_TORUS_PALETTE_BASES_R2_TO_R20.json",
+      "bytes": 58478,
+      "sha256": "1b678a6950e9a779e19be88885ae3c919807d12ac1ca0db9cc9dbaa2d0174fe1"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 1868,
+      "sha256": "d0e5a736fe7241d932a40830b17727e4df5f140fd09bfcd6308a288ed6a7b619"
+    },
+    {
+      "path": "docs/BLUEPRINT.md",
+      "bytes": 4164,
+      "sha256": "bec673c793d44dc171baa003cf12d1f066ca6ade58ba909cbdf426105f2a61cb"
+    },
+    {
+      "path": "docs/MILESTONES.md",
+      "bytes": 1366,
+      "sha256": "d070b293bfb1c4be120342e65ab19bdd0dabe78720ee5a63f3a0f15690a2f298"
+    },
+    {
+      "path": "illustrations/00_overview.svg",
+      "bytes": 5750,
+      "sha256": "cefe00e10ffe5e52d571edce3212c42f74b23cf67f3b4dabbd35ddc3b9294e37"
+    },
+    {
+      "path": "lean/audit_lean_axioms.py",
+      "bytes": 7395,
+      "sha256": "b320f5d09e70ef24a6319cce2b76f36c20bd47cbabe5533d8c0123e46c6632eb"
+    },
+    {
+      "path": "lean/BranchingCornersHJ.lean",
+      "bytes": 156,
+      "sha256": "d7291ac8d49400bdf10ffb5a21a0d23b1ca62e987331ff9b919a4e96be731f2c"
+    },
+    {
+      "path": "lean/BranchingCornersHJ/ContinuousBranchingCorners.lean",
+      "bytes": 37055,
+      "sha256": "60e47515d9e9bdfedffc5612417b09f91870cf26847683edc7535aa9c84adf7b"
+    },
+    {
+      "path": "lean/BranchingCornersHJ/DiscreteMultiBranchKernels.lean",
+      "bytes": 43184,
+      "sha256": "f424089ba7e5213ec3ce5f5669640041900dcc0d0ed027f0acf72d37e70c7708"
+    },
+    {
+      "path": "lean/BranchingCornersHJ/ModularAndTorusAdvances.lean",
+      "bytes": 87284,
+      "sha256": "e5bf8eb1e2b0a9dde26594cb8db721fc2ae7ff4ff8adb9bf0d3d02f109bbef6e"
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "bytes": 128,
+      "sha256": "fdb5b0280a6750f81c8b708e0e9e9bcd780fd776092a9110343d7e19bd99100c"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "bytes": 25,
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1070,
+      "sha256": "d16cf520a8b95020751b1b4d205ce167078b07b39e8bc040f5dd7599c724a1a6"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10096,
+      "sha256": "bd672e16d8c88a4cfac8210e128db651808251d3d11a4412044905c20a2deb38"
+    },
+    {
+      "path": "tests/test_verifier.py",
+      "bytes": 5821,
+      "sha256": "07888d5e4ae1015eeef3bac37ed9e7a31f1c7c4b28ab4ec98097d1c55c8ff02c"
+    },
+    {
+      "path": "verify_all.py",
+      "bytes": 49466,
+      "sha256": "d561579173b53c7106ef69ad9748b343f65da3b3f31f2a098469caf389bfc6cf"
+    }
+  ]
+}
